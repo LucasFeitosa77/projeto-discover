@@ -11,11 +11,11 @@ function toggleMode()  {
     // substituir a imagem
     if(html.classList.contains('light')) {
         // se tiver light mode, adicionar a imagem light
-        img.setAttribute('src', './assets/avatar-light.png')
-        img.setAttribute('alt', 'Imagem de Maik Btito sorrindo, usando óculos escuros, jaqueta e camisa preta em um fundo colorido')
+        img.setAttribute('src', './assets/avatar-light.jpg')
+        img.setAttribute('alt', 'Imagem de Lucas em uma duna de areia de frente para o céu')
     } else {
         // se tiver sem light mode, manter a imagem default
-        img.setAttribute('src', './assets/avatar.png')
+        img.setAttribute('src', './assets/avatar.jpg')
     }
 
 
